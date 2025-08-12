@@ -14,7 +14,7 @@ import javafx.scene.text.Text;
 import javafx.stage.Stage;
 
 /**
- * Beginner-friendly Checkers UI-only frontend in JavaFX.
+ * Beginner-friendly Checkers UI frontend in JavaFX.
  * This code shows:
  * - How to create a board with tiles in JavaFX.
  * - How to place pieces on specific tiles.
