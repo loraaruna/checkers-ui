@@ -44,20 +44,13 @@ impl Player {
         }
     }
 }
-/*
-#[derive(Clone, Debug, PartialEq)]
-enum GameResult {
-    InProgress,
-    RedWins,
-    BlackWins,
-    Draw,
-}*/
+
 #[derive(Clone, Serialize, Deserialize, Debug)]
 struct GameState {
     board: Board,
     current_player: i32,
-    must_capture_from: Option<(usize, usize)>, // Position that must continue capturing
-    game_result: String,                       // "in_progress", "red_wins", "black_wins", "draw"
+    must_capture_from: Option<(usize, usize)>,
+    game_result: String, // "in_progress", "red_wins", "black_wins", "draw"
     move_count: u32,
     red_pieces: u32,
     black_pieces: u32,
